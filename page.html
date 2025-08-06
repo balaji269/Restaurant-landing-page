@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>byteXL Restaurant</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Merriweather', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-heading">
+
+  <!-- Header -->
+  <header class="bg-black bg-opacity-80 fixed w-full z-20">
+    <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      <div class="flex items-center space-x-1">
+        <span class="text-sky-500 font-bold text-2xl">byte</span>
+        <span class="text-orange-600 font-semibold text-lg">XL</span>
+      </div>
+      <ul class="hidden md:flex space-x-10 text-white font-semibold text-sm">
+        <li><a class="hover:underline" href="#home">HOME</a></li>
+        <li><a class="hover:underline" href="#about">ABOUT US</a></li>
+        <li><a class="hover:underline" href="#menu">MENU</a></li>
+        <li><a class="hover:underline" href="#gallery">GALLERY</a></li>
+        <li><a class="hover:underline" href="#reservation">RESERVATION</a></li>
+        <li><a class="hover:underline" href="#location">LOCATION</a></li>
+        <li><a class="hover:underline" href="#blog">BLOG</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center px-6 pt-24 pb-12 bg-black bg-opacity-90">
+    <div class="max-w-7xl w-full flex flex-col md:flex-row items-center justify-center gap-12">
+      <div class="flex-1 max-w-xl">
+        <h1 class="text-white font-bold text-4xl md:text-5xl leading-tight">
+          Welcome To <br />
+          <span class="text-indigo-700">byteXL</span> New Flavours
+        </h1>
+        <a href="#reservation">
+          <button class="mt-8 bg-yellow-500 text-black font-semibold text-sm tracking-widest px-6 py-2 rounded-sm hover:bg-yellow-600 transition">
+            BOOK A TABLE
+          </button>
+        </a>
+        <div class="mt-8 flex justify-center space-x-8">
+          <a href="#" class="w-10 h-10 rounded-full bg-blue-800 flex items-center justify-center text-white text-lg hover:bg-blue-900 transition" title="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-full bg-sky-500 flex items-center justify-center text-white text-lg hover:bg-sky-600 transition" title="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-full bg-pink-500 flex items-center justify-center text-white text-lg hover:bg-pink-600 transition" title="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+      <div class="flex-1 max-w-lg">
+        <img src="https://storage.googleapis.com/a1aa/image/012d8fa8-b31b-4c75-0257-099e30f8ceba.jpg" alt="Fresh food" class="w-full h-auto rounded-md object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 px-6 text-center bg-black">
+    <h2 class="text-3xl font-bold mb-6 text-yellow-400">About Us</h2>
+    <p class="max-w-3xl mx-auto text-gray-300">byteXL Restaurant offers a modern twist on traditional dishes, blending spices and stories to serve unforgettable experiences on every plate.</p>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-16 px-6 text-center bg-gray-900">
+    <h2 class="text-3xl font-bold mb-6 text-yellow-400">Our Menu</h2>
+    <p class="max-w-3xl mx-auto text-gray-300">Explore categories like Starters, Mains, and Desserts. Coming Soon!</p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-16 px-6 text-center bg-black">
+    <h2 class="text-3xl font-bold mb-6 text-yellow-400">Gallery</h2>
+    <p class="text-gray-300">Our moments in photos coming soon!</p>
+  </section>
+
+  <!-- Reservation Form -->
+  <section id="reservation" class="py-16 px-6 text-center bg-gray-900">
+    <h2 class="text-3xl font-bold mb-6 text-yellow-400">Book a Table</h2>
+    <form onsubmit="handleReservation(event)" class="max-w-md mx-auto space-y-4">
+      <input type="text" name="name" placeholder="Full Name" required class="w-full p-3 rounded bg-white text-black" />
+      <input type="email" name="email" placeholder="Email Address" required class="w-full p-3 rounded bg-white text-black" />
+      <input type="datetime-local" name="datetime" required class="w-full p-3 rounded bg-white text-black" />
+      <button type="submit" class="bg-yellow-500 px-6 py-3 rounded font-bold text-black hover:bg-yellow-600">Reserve Now</button>
+    </form>
+  </section>
+
+  <!-- Location -->
+  <section id="location" class="py-16 px-6 text-center bg-black">
+    <h2 class="text-3xl font-bold mb-6 text-yellow-400">Our Location</h2>
+    <p class="text-gray-300">Visit us in Aurangabad. Map & Address coming soon.</p>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="py-16 px-6 text-center bg-gray-900">
+    <h2 class="text-3xl font-bold mb-6 text-yellow-400">Our Blog</h2>
+    <p class="text-gray-300">Coming soon: Recipes, Chef Interviews, Events & More!</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-center py-6 text-gray-400">
+    <p>&copy; 2025 byteXL Restaurant. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function handleReservation(event) {
+      event.preventDefault();
+      alert("✅ Your reservation has been received! We look forward to welcoming you at byteXL.");
+    }
+  </script>
+</body>
+</html>
